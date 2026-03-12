@@ -1,0 +1,4 @@
+interface:
+  display_name: "MSA Analysis"
+  short_description: "Inspect and quantify aligned FASTA MSAs"
+  default_prompt: "Use $msa-analysis to inspect an aligned FASTA MSA and extract the smallest useful quantitative or paginated view."
